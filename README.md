@@ -24,3 +24,4 @@ Monitoraggio della ricerca di una nuova abitazione, con report periodici (ogni 2
 - [Report n.8 – 05/12/2026](report/2026-12-05_report-08.md)
 - [Report n.9 – 07/12/2026](report/2026-12-07_report-09.md)
 - [Report n.10 – 09/12/2026](report/2026-12-09_report-10.md)
+- [Report n.11 – 11/12/2026](report/2026-12-11_report-11.md)
