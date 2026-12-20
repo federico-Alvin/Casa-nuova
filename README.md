@@ -13,6 +13,18 @@ Monitoraggio della ricerca di una nuova abitazione, con report periodici (ogni 2
 | Stato | Preferibile da ristrutturare, edificio non recente | Preferibile da ristrutturare |
 | Budget (solo prezzo d'acquisto, ristrutturazione esclusa) | € 600.000 | € 450.000 |
 
+### ⭐ Zona a massima priorità (dal 20/12/2026): Infernetto – Castel Fusano
+
+| Parametro | Infernetto – Castel Fusano (Roma, Municipio X) |
+|---|---|
+| Priorità | **Massima**: sezione dedicata in apertura di ogni report |
+| Tipologia | Villino/villa con giardino (tipologia prevalente in zona) oppure attico/piano alto con terrazza ampia |
+| Superficie | 100–200 m² (villino) / 100–120 m² (attico) |
+| Esterno | Ampio giardino, preferibilmente esposto a sud / terrazza ampia |
+| Stato | Preferibile da ristrutturare |
+| Budget (solo prezzo d'acquisto) | € 600.000 (budget Roma, in attesa di conferma) |
+| Zone limitrofe monitorate | Axa, Casal Palocco, Lido di Castel Fusano (secondarie) |
+
 ## Report
 - [Report n.1 – 21/11/2026](report/2026-11-21_report-01.md)
 - [Report n.2 – 23/11/2026](report/2026-11-23_report-02.md)
@@ -29,3 +41,4 @@ Monitoraggio della ricerca di una nuova abitazione, con report periodici (ogni 2
 - [Report n.13 – 15/12/2026](report/2026-12-15_report-13.md)
 - [Report n.14 – 17/12/2026](report/2026-12-17_report-14.md)
 - [Report n.15 – 19/12/2026](report/2026-12-19_report-15.md)
+- [Focus Infernetto – Castel Fusano – 20/12/2026](report/2026-12-20_focus-infernetto.md)
