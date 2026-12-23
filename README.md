@@ -43,3 +43,4 @@ Monitoraggio della ricerca di una nuova abitazione, con report periodici (ogni 2
 - [Report n.15 – 19/12/2026](report/2026-12-19_report-15.md)
 - [Focus Infernetto – Castel Fusano – 20/12/2026](report/2026-12-20_focus-infernetto.md)
 - [Report n.16 – 21/12/2026](report/2026-12-21_report-16.md)
+- [Report n.17 – 23/12/2026](report/2026-12-23_report-17.md)
